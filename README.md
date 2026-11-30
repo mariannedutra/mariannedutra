@@ -6,8 +6,8 @@ Very curious and studious... Full-stack developer and educator, I am passionate 
 
 ## 🎓 Background
 
-- **Education**: Graduated in Software Engineering from CEULP/ULBRA (2025) and currently pursuing a postgraduate degree in Generative Artificial Intelligence Application Development.
-- **Experience**: 7+ years in tech area (since 2018). 5+ years in software development. 
+- **Education**: Graduated in Software Engineering from CEULP/ULBRA (2025) and postgraduated degree in Generative Artificial Intelligence Application Development.
+- **Experience**: 8+ years in tech area (since 2018). 6+ years in software development. 
 
 ## 🚀 Featured Projects
 
