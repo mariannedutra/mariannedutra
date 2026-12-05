@@ -1,8 +1,16 @@
+<p align="center">
+  <a href="https://maryclaire.ghosttp.dev"><img src="assets/terminal-en.svg" alt="Terminal animation: maryclaire@omarchy runs whoami, lists my interests and opens my blog" width="760"></a>
+</p>
+
 <h1 align="center">Hi, I'm Marianne 👋</h1>
 
 <p align="center">
   <strong>Software Engineer · University Professor · AI Enthusiast</strong><br>
   Palmas, Tocantins 🇧🇷
+</p>
+
+<p align="center">
+  <a href="https://maryclaire.ghosttp.dev"><img src="https://img.shields.io/badge/My_blog-maryclaire.ghosttp.dev-bb9af7?style=for-the-badge&labelColor=1a1b26" alt="maryclaire.ghosttp.dev"></a>
 </p>
 
 <p align="center">
@@ -17,6 +25,15 @@ and research Artificial Intelligence, especially what LLMs can do when they run 
 
 Most of what I make starts with *"I wonder if I can..."*. Lately that has meant turning my Linux desktop into a
 music and creative audiovisual studio, editing videos and writing class material that students can clone and run.
+
+## 📓 Latest from my blog
+
+My logbook, where I write notes, reviews and experiments in software engineering and AI. In Portuguese.
+
+<!-- BLOG-POST-LIST:START -->
+- 📓 [O que fazer as 22h da noite de uma sexta](https://maryclaire.ghosttp.dev) <sub>05/12/2026</sub>
+- 📓 [Oi, esse é meu primeiro post](https://maryclaire.ghosttp.dev) <sub>27/11/2026</sub>
+<!-- BLOG-POST-LIST:END -->
 
 ## 🎓 Background
 
@@ -62,6 +79,16 @@ Small, focused repos I write for my students, so they can see each concept worki
 - 🎬 **Making videos:** editing in DaVinci Resolve and animating b-roll in code with Remotion
 - 🗂️ **Markdown for everything:** study notes, class plans and project docs, each in its own vault
 - 🖥️ **Self-hosting:** I run my own server, because I like knowing how things work underneath
+
+## 🐍 My GitHub activity
+
+Every green square is a day of commits. The snake eats them, and it updates itself every day.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariannedutra/mariannedutra/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariannedutra/mariannedutra/output/github-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/mariannedutra/mariannedutra/output/github-snake.svg">
+</picture>
 
 ## 📫 Let's connect
 

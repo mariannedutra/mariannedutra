@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="232" viewBox="0 0 880 232" role="img" aria-label="maryclaire@omarchy terminal">
+<style>
+text{font-family:"JetBrains Mono","JetBrainsMono Nerd Font",ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:16px;white-space:pre}
+.o{opacity:0;animation:show .01s forwards}
+@keyframes show{to{opacity:1}}
+@keyframes type{to{transform:translateX(880px)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cur{opacity:0;animation:show .01s 7.8s forwards}
+.cur rect{animation:blink 1s step-end 7.8s infinite}
+</style>
+<rect width="880" height="232" rx="12" fill="#1a1b26" stroke="#2f334d"/>
+<rect width="880" height="34" rx="12" fill="#16161e"/><rect y="22" width="880" height="12" fill="#16161e"/>
+<circle cx="22" cy="17" r="6" fill="#f7768e"/><circle cx="42" cy="17" r="6" fill="#e0af68"/><circle cx="62" cy="17" r="6" fill="#9ece6a"/>
+<text x="440.0" y="22" text-anchor="middle" fill="#565f89" style="font-size:13px">maryclaire@omarchy: ~</text>
+<text class="o" style="animation-delay:0.2s" x="28" y="76" textLength="211.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#9ece6a">maryclaire</tspan><tspan fill="#7aa2f7">@omarchy</tspan><tspan fill="#bb9af7"> ~ </tspan><tspan fill="#c0caf5">$</tspan></text>
+<text x="248.79999999999998" y="76" fill="#c0caf5" textLength="57.6" lengthAdjust="spacingAndGlyphs">whoami</text><rect x="248.79999999999998" y="60" width="67.2" height="22" fill="#1a1b26" style="animation:type 0.7s steps(6) 0.6s forwards"/>
+<text class="o" style="animation-delay:1.6s" x="28" y="104"><tspan fill="#c0caf5" font-weight="bold">Marianne Dutra · engenheira de software · professora · entusiasta de IA</tspan></text>
+<text class="o" style="animation-delay:2.1s" x="28" y="140" textLength="211.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#9ece6a">maryclaire</tspan><tspan fill="#7aa2f7">@omarchy</tspan><tspan fill="#bb9af7"> ~ </tspan><tspan fill="#c0caf5">$</tspan></text>
+<text x="248.79999999999998" y="140" fill="#c0caf5" textLength="134.4" lengthAdjust="spacingAndGlyphs">ls ~/interests</text><rect x="248.79999999999998" y="124" width="144.0" height="22" fill="#1a1b26" style="animation:type 1.2s steps(14) 2.5s forwards"/>
+<text class="o" style="animation-delay:4.00s" x="28.0" y="168" fill="#7aa2f7" font-weight="bold">ia/</text>
+<text class="o" style="animation-delay:4.15s" x="85.6" y="168" fill="#9ece6a" font-weight="bold">web/</text>
+<text class="o" style="animation-delay:4.30s" x="152.8" y="168" fill="#e0af68" font-weight="bold">ensino/</text>
+<text class="o" style="animation-delay:4.45s" x="248.8" y="168" fill="#bb9af7" font-weight="bold">musica/</text>
+<text class="o" style="animation-delay:4.60s" x="344.8" y="168" fill="#f7768e" font-weight="bold">videos/</text>
+<text class="o" style="animation-delay:4.75s" x="440.8" y="168" fill="#7dcfff" font-weight="bold">teclados/</text>
+<text class="o" style="animation-delay:5.3s" x="28" y="204" textLength="211.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#9ece6a">maryclaire</tspan><tspan fill="#7aa2f7">@omarchy</tspan><tspan fill="#bb9af7"> ~ </tspan><tspan fill="#c0caf5">$</tspan></text>
+<text x="248.79999999999998" y="204" fill="#c0caf5" textLength="259.2" lengthAdjust="spacingAndGlyphs">open maryclaire.ghosttp.dev</text><rect x="248.79999999999998" y="188" width="268.8" height="22" fill="#1a1b26" style="animation:type 1.6s steps(27) 5.7s forwards"/>
+<text class="o" style="animation-delay:7.5s" x="527.2" y="204" textLength="249.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#565f89"># </tspan><tspan fill="#e0af68">leia meu diário de bordo</tspan></text>
+<g class="cur"><rect x="786.4" y="190" width="9.6" height="18" fill="#c0caf5"/></g>
+</svg>

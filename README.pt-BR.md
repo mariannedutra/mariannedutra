@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://maryclaire.ghosttp.dev"><img src="assets/terminal-pt.svg" alt="Animação de terminal: maryclaire@omarchy roda whoami, lista meus interesses e abre meu blog" width="760"></a>
+</p>
+
 <h1 align="center">Oi, eu sou a Marianne 👋</h1>
 
 <p align="center">
@@ -17,6 +21,15 @@ na faculdade e pesquiso Inteligência Artificial, principalmente o que os LLMs c
 
 Quase tudo que eu crio começa com *"será que dá pra..."*. Ultimamente isso virou transformar meu Linux num studio de
 música, editar vídeos e escrever material de aula que os alunos possam clonar e rodar.
+
+## 📓 Últimas do blog
+
+Meu diário de bordo, com notas, reviews e experimentos de engenharia de software e IA.
+
+<!-- BLOG-POST-LIST:START -->
+- 📓 [O que fazer as 22h da noite de uma sexta](https://maryclaire.ghosttp.dev) <sub>05/12/2026</sub>
+- 📓 [Oi, esse é meu primeiro post](https://maryclaire.ghosttp.dev) <sub>27/11/2026</sub>
+<!-- BLOG-POST-LIST:END -->
 
 ## 🎓 Formação
 
@@ -65,6 +78,16 @@ construírem o deles:
 - ⌨️ **Teclados mecânicos:** o hobby que nunca acaba
 - 🗂️ **Obsidian para tudo:** notas de estudo, planos de aula e documentação de projetos, cada um no seu cofre
 - 🖥️ **Self-hosting:** mantenho meu próprio servidor, porque gosto de saber como as coisas funcionam por baixo
+
+## 🐍 Minha atividade no GitHub
+
+Cada quadradinho verde é um dia de commits. A cobrinha come todos eles e se atualiza sozinha todo dia.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mariannedutra/mariannedutra/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariannedutra/mariannedutra/output/github-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/mariannedutra/mariannedutra/output/github-snake.svg">
+</picture>
 
 ## 📫 Vamos conversar
 
