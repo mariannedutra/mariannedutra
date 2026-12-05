@@ -2,14 +2,14 @@
   <a href="https://maryclaire.ghosttp.dev"><img src="assets/terminal-en.svg" alt="Terminal animation: maryclaire@omarchy runs whoami, lists my interests and opens my blog" width="760"></a>
 </p>
 
-<h1>Hi, my name is Marianne Dutra</h1>
+<h1 align="center">Hi, my name is Marianne Dutra</h1>
 
-<p>
+<p align="center">
   <strong>Software Engineer · University Professor · AI Enthusiast</strong><br>
   Palmas, Tocantins 🇧🇷
 </p>
 
-<p>
+<p align="center">
   <a href="https://maryclaire.ghosttp.dev"><img src="https://img.shields.io/badge/My_blog-maryclaire.ghosttp.dev-bb9af7?style=for-the-badge&labelColor=1a1b26" alt="maryclaire.ghosttp.dev"></a>
 </p>
 
