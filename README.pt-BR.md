@@ -26,9 +26,8 @@ música e audiovisual criativo, editar vídeos e escrever material de aula que o
 
 Meu diário de bordo, com notas, reviews e experimentos de engenharia de software e IA.
 
-<!-- BLOG-POST-LIST:START -->
-- 📓 [O que fazer as 22h da noite de uma sexta](https://maryclaire.ghosttp.dev) <sub>05/12/2026</sub>
-- 📓 [Oi, esse é meu primeiro post](https://maryclaire.ghosttp.dev) <sub>27/11/2026</sub>
+<!-- BLOG-POST-LIST:START -->- 📓 [O que fazer as 22h da noite de uma sexta](https://maryclaire.ghosttp.dev/posts/o-que-fazer-as-22h-da-noite-de-uma-sexta) <sub>05/12/2026</sub>
+- 📓 [Oi, esse é meu primeiro post](https://maryclaire.ghosttp.dev/posts/oi-esse-e-meu-primeiro-post) <sub>27/11/2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 ## 🎓 Formação
