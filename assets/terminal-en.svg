@@ -22,7 +22,7 @@ text{font-family:"JetBrains Mono","JetBrainsMono Nerd Font",ui-monospace,SFMono-
 <text class="o" style="animation-delay:4.30s" x="152.8" y="168" fill="#e0af68" font-weight="bold">teaching/</text>
 <text class="o" style="animation-delay:4.45s" x="268.0" y="168" fill="#bb9af7" font-weight="bold">music/</text>
 <text class="o" style="animation-delay:4.60s" x="354.4" y="168" fill="#f7768e" font-weight="bold">videos/</text>
-<text class="o" style="animation-delay:4.75s" x="450.4" y="168" fill="#7dcfff" font-weight="bold">keyboards/</text>
+<text class="o" style="animation-delay:4.75s" x="450.4" y="168" fill="#7dcfff" font-weight="bold">self-hosting/</text>
 <text class="o" style="animation-delay:5.3s" x="28" y="204" textLength="211.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#9ece6a">maryclaire</tspan><tspan fill="#7aa2f7">@omarchy</tspan><tspan fill="#bb9af7"> ~ </tspan><tspan fill="#c0caf5">$</tspan></text>
 <text x="248.79999999999998" y="204" fill="#c0caf5" textLength="259.2" lengthAdjust="spacingAndGlyphs">open maryclaire.ghosttp.dev</text><rect x="248.79999999999998" y="188" width="268.8" height="22" fill="#1a1b26" style="animation:type 1.6s steps(27) 5.7s forwards"/>
 <text class="o" style="animation-delay:7.5s" x="527.2" y="204" textLength="163.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#565f89"># </tspan><tspan fill="#e0af68">read my logbook</tspan></text>

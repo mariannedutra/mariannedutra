@@ -20,7 +20,7 @@ na faculdade e pesquiso Inteligência Artificial, principalmente o que os LLMs c
 **localmente** e quando trabalham **como agentes** ao lado das pessoas.
 
 Quase tudo que eu crio começa com *"será que dá pra..."*. Ultimamente isso virou transformar meu Linux num studio de
-música, editar vídeos e escrever material de aula que os alunos possam clonar e rodar.
+música e audiovisual criativo, editar vídeos e escrever material de aula que os alunos possam clonar e rodar.
 
 ## 📓 Últimas do blog
 
@@ -50,7 +50,7 @@ Meu diário de bordo, com notas, reviews e experimentos de engenharia de softwar
 | 💬 **[ChatWithLLM](https://github.com/mariannedutra/ChatWithLLM)** | Interface de chat para LLMs locais, apresentada no Ciclo de Seminários da Ulbra Palmas. | Python, Streamlit, Ollama |
 | 📅 **[Agendei](https://github.com/mariannedutra/agendei)** | Sistema de agendamento para salões, clínicas e consultorias: painel, agenda do dia e horários sem conflito. | Next.js, TypeScript, Prisma, Tailwind |
 
-## 🍎 Da sala de aula
+## Da sala de aula
 
 Repositórios pequenos e focados que eu escrevo para os meus alunos verem cada conceito funcionando antes de
 construírem o deles:
@@ -61,7 +61,7 @@ construírem o deles:
 - [to-do-list-com-favoritos](https://github.com/mariannedutra/to-do-list-com-favoritos) e [multi-catalogo](https://github.com/mariannedutra/multi-catalogo): Hooks, rotas e Context API no React
 - [CriandoUmMinigame](https://github.com/mariannedutra/CriandoUmMinigame): um roteiro para o seu primeiro minigame, de uma das minhas palestras
 
-## 💻 Tecnologias
+## Tecnologias
 
 **Linguagens:** Python, JavaScript, TypeScript, Java, C#, Bash, Lua<br>
 **Frontend:** React, Next.js, Angular, Tailwind CSS, Streamlit<br>
@@ -70,13 +70,12 @@ construírem o deles:
 **Jogos:** Unity, PyGame<br>
 **No dia a dia:** Linux, Git, Docker, Obsidian, Scrum, Jira
 
-## 🎧 Além do código
+## Além do código
 
 - 🐧 **Linux todo dia:** uso o [Omarchy](https://omarchy.org) com Hyprland, e passo mais tempo do que admito ajustando ele
 - 🎶 **Fazendo música:** Ardour, LMMS e live coding com Strudel, tudo com software livre
 - 🎬 **Fazendo vídeos:** edição no DaVinci Resolve e b-roll animado em código com Remotion
-- ⌨️ **Teclados mecânicos:** o hobby que nunca acaba
-- 🗂️ **Obsidian para tudo:** notas de estudo, planos de aula e documentação de projetos, cada um no seu cofre
+- 🗂️ **Markdown para tudo:** notas de estudo, planos de aula e documentação de projetos, cada um no seu cofre
 - 🖥️ **Self-hosting:** mantenho meu próprio servidor, porque gosto de saber como as coisas funcionam por baixo
 
 ## 🐍 Minha atividade no GitHub
@@ -93,4 +92,4 @@ Cada quadradinho verde é um dia de commits. A cobrinha come todos eles e se atu
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marianne-lacerda-dutra-theodoro/)
 
-Sempre aberta a conversas sobre IA na educação, LLMs locais, ensino de programação e open source.
+Sempre aberta a conversar sobre qualquer coisa que escrevi aqui em cima.
