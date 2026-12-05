@@ -16,7 +16,7 @@ and research Artificial Intelligence, especially what LLMs can do when they run 
 **as agents** next to people.
 
 Most of what I make starts with *"I wonder if I can..."*. Lately that has meant turning my Linux desktop into a
-music studio, editing videos and writing class material that students can clone and run.
+music and creative audiovisual studio, editing videos and writing class material that students can clone and run.
 
 ## 🎓 Background
 
@@ -36,7 +36,7 @@ music studio, editing videos and writing class material that students can clone 
 | 💬 **[ChatWithLLM](https://github.com/mariannedutra/ChatWithLLM)** | A chat interface for local LLMs, presented at the ULBRA Palmas seminar series. | Python, Streamlit, Ollama |
 | 📅 **[Agendei](https://github.com/mariannedutra/agendei)** | Booking system for salons, clinics and consultancies: dashboard, daily agenda and conflict-free scheduling. | Next.js, TypeScript, Prisma, Tailwind |
 
-## 🍎 From the classroom
+## From the classroom
 
 Small, focused repos I write for my students, so they can see each concept working before they build their own:
 
@@ -46,7 +46,7 @@ Small, focused repos I write for my students, so they can see each concept worki
 - [to-do-list-com-favoritos](https://github.com/mariannedutra/to-do-list-com-favoritos) and [multi-catalogo](https://github.com/mariannedutra/multi-catalogo): React Hooks, routing and the Context API
 - [CriandoUmMinigame](https://github.com/mariannedutra/CriandoUmMinigame): a roadmap for your first minigame, from one of my talks
 
-## 💻 Tech I work with
+## Tech I work with
 
 **Languages:** Python, JavaScript, TypeScript, Java, C#, Bash, Lua<br>
 **Frontend:** React, Next.js, Angular, Tailwind CSS, Streamlit<br>
@@ -55,17 +55,16 @@ Small, focused repos I write for my students, so they can see each concept worki
 **Games:** Unity, PyGame<br>
 **Everyday tools:** Linux, Git, Docker, Obsidian, Scrum, Jira
 
-## 🎧 Beyond code
+## Beyond code
 
 - 🐧 **Linux every day:** I run [Omarchy](https://omarchy.org) with Hyprland, and I spend more time than I'd like to admit tuning it
 - 🎶 **Making music:** Ardour, LMMS and live coding with Strudel, all on free software
 - 🎬 **Making videos:** editing in DaVinci Resolve and animating b-roll in code with Remotion
-- ⌨️ **Mechanical keyboards:** the hobby that never ends
-- 🗂️ **Obsidian for everything:** study notes, class plans and project docs, each in its own vault
+- 🗂️ **Markdown for everything:** study notes, class plans and project docs, each in its own vault
 - 🖥️ **Self-hosting:** I run my own server, because I like knowing how things work underneath
 
 ## 📫 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marianne-lacerda-dutra-theodoro/)
 
-Open to conversations about AI in education, local LLMs, teaching programming and open source.
+Open to conversations about the things that I've wroted above.
