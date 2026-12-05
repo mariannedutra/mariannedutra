@@ -26,31 +26,22 @@ and research Artificial Intelligence, especially what LLMs can do when they run 
 Most of what I make starts with *"I wonder if I can..."*. Lately that has meant turning my Linux desktop into a
 music and creative audiovisual studio, editing videos and writing class material that students can clone and run.
 
-## 📓 Latest from my blog
-
-My logbook, where I write notes, reviews and experiments in software engineering and AI. In Portuguese.
-
-<!-- BLOG-POST-LIST:START -->- 📓 [O que fazer as 22h da noite de uma sexta](https://maryclaire.ghosttp.dev/posts/o-que-fazer-as-22h-da-noite-de-uma-sexta) <sub>05/12/2026</sub>
-- 📓 [Oi, esse é meu primeiro post](https://maryclaire.ghosttp.dev/posts/oi-esse-e-meu-primeiro-post) <sub>27/11/2026</sub>
-<!-- BLOG-POST-LIST:END -->
-
-## 🎓 Background
+## Background
 
 - **B.Sc. in Software Engineering**, CEULP/ULBRA (2025)
 - **Postgraduate degree** in Generative AI Application Development
 - **8+ years in tech** (since 2018), 6+ of them writing software
 - **Professor** of *Web Software Development* at CEULP/ULBRA: many of my public repos are live demos from class
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🎹 **[Omarchy Music Studio](https://github.com/mariannedutra/omarchy-music-studio)** | Turns an Omarchy (Arch + Hyprland) machine into a music workstation: DAWs, synths, live coding, a free sound library and low-latency PipeWire profiles. Built to work with AI agents. | Bash, PipeWire, Lua |
-| 🕹️ **[Insólito](https://github.com/mariannedutra/insolito)** | My final graduation project: an educational puzzle game that tests logic and deduction. Event-driven architecture captures gameplay data, and an AI agent service gives the player hints. | Unity, C#, EDA, AI |
-| 🌳 **[REDD+ Platform](https://github.com/mariannedutra/hackamarh)** | Web platform for managing the REDD+ program (reducing deforestation emissions), from calls for proposals to project accountability. | Next.js, Supabase, Postgres |
-| 🧠 **[Local RAG](https://github.com/mariannedutra/local-rag)** | A study of Retrieval-Augmented Generation with local LLMs: document retrieval and generation with no cloud involved. | Python, Ollama, ChromaDB, LangChain |
-| 💬 **[ChatWithLLM](https://github.com/mariannedutra/ChatWithLLM)** | A chat interface for local LLMs, presented at the ULBRA Palmas seminar series. | Python, Streamlit, Ollama |
-| 📅 **[Agendei](https://github.com/mariannedutra/agendei)** | Booking system for salons, clinics and consultancies: dashboard, daily agenda and conflict-free scheduling. | Next.js, TypeScript, Prisma, Tailwind |
+| **[Omarchy Music Studio](https://github.com/mariannedutra/omarchy-music-studio)** | Turns an Omarchy (Arch + Hyprland) machine into a music workstation: DAWs, synths, live coding, a free sound library and low-latency PipeWire profiles. Built to work with AI agents. | Bash, PipeWire, Lua |
+| **[Insólito](https://github.com/mariannedutra/insolito)** | My final graduation project: an educational puzzle game that tests logic and deduction. Event-driven architecture captures gameplay data, and an AI agent service gives the player hints. | Unity, C#, EDA, AI |
+| **[REDD+ Platform](https://github.com/mariannedutra/hackamarh)** | Web platform for managing the REDD+ program (reducing deforestation emissions), from calls for proposals to project accountability. | Next.js, Supabase, Postgres |
+| **[Local RAG](https://github.com/mariannedutra/local-rag)** | A study of Retrieval-Augmented Generation with local LLMs: document retrieval and generation with no cloud involved. | Python, Ollama, ChromaDB, LangChain |
+| **[ChatWithLLM](https://github.com/mariannedutra/ChatWithLLM)** | A chat interface for local LLMs, presented at the ULBRA Palmas seminar series. | Python, Streamlit, Ollama |
 
 ## From the classroom
 
@@ -73,11 +64,11 @@ Small, focused repos I write for my students, so they can see each concept worki
 
 ## Beyond code
 
-- 🐧 **Linux every day:** I run [Omarchy](https://omarchy.org) with Hyprland, and I spend more time than I'd like to admit tuning it
-- 🎶 **Making music:** Ardour, LMMS and live coding with Strudel, all on free software
-- 🎬 **Making videos:** editing in DaVinci Resolve and animating b-roll in code with Remotion
-- 🗂️ **Markdown for everything:** study notes, class plans and project docs, each in its own vault
-- 🖥️ **Self-hosting:** I run my own server, because I like knowing how things work underneath
+- **Linux every day:** I run [Omarchy](https://omarchy.org) with Hyprland, and I spend more time than I'd like to admit tuning it
+- **Making music:** Ardour, LMMS and live coding with Strudel, all on free software
+- **Making videos:** editing in DaVinci Resolve and animating b-roll in code with Remotion
+- **Markdown for everything:** study notes, class plans and project docs, each in its own vault
+- **Self-hosting:** I run my own server, because I like knowing how things work underneath
 
 ## 🐍 My GitHub activity
 
