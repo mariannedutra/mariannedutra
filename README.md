@@ -1,73 +1,71 @@
-# Marianne Dutra
+<h1 align="center">Hi, I'm Marianne 👋</h1>
 
-**Software Engineer | University Professor | AI Enthusiast**
+<p align="center">
+  <strong>Software Engineer · University Professor · AI Enthusiast</strong><br>
+  Palmas, Tocantins 🇧🇷
+</p>
 
-Very curious and studious... Full-stack developer and educator, I am passionate about Scientific Research, Artificial Intelligence, and Web Development. 
+<p align="center">
+  🇧🇷 <a href="README.pt-BR.md">Leia em português</a>
+</p>
+
+---
+
+I'm curious by nature and a student at heart. I build full-stack software, teach web development at university,
+and research Artificial Intelligence, especially what LLMs can do when they run **locally** and when they work
+**as agents** next to people.
+
+Most of what I make starts with *"I wonder if I can..."*. Lately that has meant turning my Linux desktop into a
+music studio, editing videos and writing class material that students can clone and run.
 
 ## 🎓 Background
 
-- **Education**: Graduated in Software Engineering from CEULP/ULBRA (2025) and postgraduated degree in Generative Artificial Intelligence Application Development.
-- **Experience**: 8+ years in tech area (since 2018). 6+ years in software development. 
+- **B.Sc. in Software Engineering**, CEULP/ULBRA (2025)
+- **Postgraduate degree** in Generative AI Application Development
+- **8+ years in tech** (since 2018), 6+ of them writing software
+- **Professor** of *Web Software Development* at CEULP/ULBRA: many of my public repos are live demos from class
 
-## 🚀 Featured Projects
+## 🚀 Featured projects
 
-### [Insólito](link-para-repo)
-**Educational Game | Unity & C#**
+| Project | What it is | Stack |
+|---|---|---|
+| 🎹 **[Omarchy Music Studio](https://github.com/mariannedutra/omarchy-music-studio)** | Turns an Omarchy (Arch + Hyprland) machine into a music workstation: DAWs, synths, live coding, a free sound library and low-latency PipeWire profiles. Built to work with AI agents. | Bash, PipeWire, Lua |
+| 🕹️ **[Insólito](https://github.com/mariannedutra/insolito)** | My final graduation project: an educational puzzle game that tests logic and deduction. Event-driven architecture captures gameplay data, and an AI agent service gives the player hints. | Unity, C#, EDA, AI |
+| 🌳 **[REDD+ Platform](https://github.com/mariannedutra/hackamarh)** | Web platform for managing the REDD+ program (reducing deforestation emissions), from calls for proposals to project accountability. | Next.js, Supabase, Postgres |
+| 🧠 **[Local RAG](https://github.com/mariannedutra/local-rag)** | A study of Retrieval-Augmented Generation with local LLMs: document retrieval and generation with no cloud involved. | Python, Ollama, ChromaDB, LangChain |
+| 💬 **[ChatWithLLM](https://github.com/mariannedutra/ChatWithLLM)** | A chat interface for local LLMs, presented at the ULBRA Palmas seminar series. | Python, Streamlit, Ollama |
+| 📅 **[Agendei](https://github.com/mariannedutra/agendei)** | Booking system for salons, clinics and consultancies: dashboard, daily agenda and conflict-free scheduling. | Next.js, TypeScript, Prisma, Tailwind |
 
-Final graduation project featuring a scalable educational game built with Unity and C#. Implements Event-Driven Architecture (EDA) for structured data capture, integrating with external AI agent services for intelligent gameplay orientations.
+## 🍎 From the classroom
 
-**Tech Stack**: Unity, C#, EDA, AI Integration
+Small, focused repos I write for my students, so they can see each concept working before they build their own:
 
----
+- [why-index-dot-html](https://github.com/mariannedutra/why-index-dot-html): where the `index.html` convention comes from, as a live demo
+- [server-challenger](https://github.com/mariannedutra/server-challenger): practice building simple servers with Express and SQLite
+- [meublog-fullstack](https://github.com/mariannedutra/meublog-fullstack): front-end and back-end integration
+- [to-do-list-com-favoritos](https://github.com/mariannedutra/to-do-list-com-favoritos) and [multi-catalogo](https://github.com/mariannedutra/multi-catalogo): React Hooks, routing and the Context API
+- [CriandoUmMinigame](https://github.com/mariannedutra/CriandoUmMinigame): a roadmap for your first minigame, from one of my talks
 
-### [Local RAG](link-para-repo)
-**AI Research | Retrieval-Augmented Generation**
+## 💻 Tech I work with
 
-Comprehensive study on implementing RAG (Retrieval-Augmented Generation) systems locally, exploring efficient document retrieval and LLM integration without cloud dependencies.
+**Languages:** Python, JavaScript, TypeScript, Java, C#, Bash, Lua<br>
+**Frontend:** React, Next.js, Angular, Tailwind CSS, Streamlit<br>
+**Backend:** Node.js, Express, FastAPI, Spring Boot, Supabase, Prisma, PostgreSQL, SQLite<br>
+**AI:** LLM agents, RAG, LangChain, Ollama, ChromaDB, Hugging Face, DeepFace<br>
+**Games:** Unity, PyGame<br>
+**Everyday tools:** Linux, Git, Docker, Obsidian, Scrum, Jira
 
-**Tech Stack**: Ollama, ChromaDB, LangChain, Python
+## 🎧 Beyond code
 
----
+- 🐧 **Linux every day:** I run [Omarchy](https://omarchy.org) with Hyprland, and I spend more time than I'd like to admit tuning it
+- 🎶 **Making music:** Ardour, LMMS and live coding with Strudel, all on free software
+- 🎬 **Making videos:** editing in DaVinci Resolve and animating b-roll in code with Remotion
+- ⌨️ **Mechanical keyboards:** the hobby that never ends
+- 🗂️ **Obsidian for everything:** study notes, class plans and project docs, each in its own vault
+- 🖥️ **Self-hosting:** I run my own server, because I like knowing how things work underneath
 
-### [ChatWithLLM](link-para-repo)
-**Interactive AI Interface**
-
-Streamlit-based chat interface for local LLM interaction using Ollama, providing a user-friendly environment for AI conversations.
-
-**Tech Stack**: Streamlit, Ollama, Python
-
----
-
-### [University Crawler](link-para-repo)
-**Data Extraction Tool**
-
-Automated web scraper for extracting academic monographs from ULBRA University's repository, facilitating research and academic data analysis.
-
-**Tech Stack**: Python, Scrapy, Web Scraping
-
----
-
-### [To-Do List with Favorites](link-para-repo)
-**Educational React Project**
-
-Teaching resource demonstrating React fundamentals including Hooks, Routing, and Context API. Created for undergraduate Computer Science students at CEULP/ULBRA.
-
-**Tech Stack**: React, Context API, React Router
-
-## 💻 Technical Skills
-
-**Languages**: Python, JavaScript, TypeScript, Java and C#
-
-**Frontend**: React, Next.js, Angular and Streamlit
-
-**Backend**: Node.js, FastAPI, SpringBoot
-
-**AI/ML**: LangChain, DeepFace, HuggingFace, Ollama, ChromaDB
-
-**Game Development**: Unity and PyGame
-
-**More**: Git, GitHub, Docker, VS Code, Linux, SCRUM, Jira
-
-## 📫 Connect With Me
+## 📫 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marianne-lacerda-dutra-theodoro/)
+
+Open to conversations about AI in education, local LLMs, teaching programming and open source.
