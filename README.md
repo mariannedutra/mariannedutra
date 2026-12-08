@@ -38,6 +38,7 @@ music and creative audiovisual studio, editing videos and writing class material
 | Project | What it is | Stack |
 |---|---|---|
 | **[Omarchy Music Studio](https://github.com/mariannedutra/omarchy-music-studio)** | Turns an Omarchy (Arch + Hyprland) machine into a music workstation: DAWs, synths, live coding, a free sound library and low-latency PipeWire profiles. Built to work with AI agents. | Bash, PipeWire, Lua |
+| **[Omarchy Creative Studio](https://github.com/mariannedutra/omarchy-creative-studio)** | Turns an Omarchy machine into a video workstation: editors, motion graphics, code-to-video templates, local AI images and automation scripts, behind one keyboard-driven menu. Made for creating videos together with an AI agent, and it smooths over DaVinci Resolve's rough edges on Linux. | Bash, Remotion, ComfyUI, Lua |
 | **[Insólito](https://github.com/mariannedutra/insolito)** | My final graduation project: an educational puzzle game that tests logic and deduction. Event-driven architecture captures gameplay data, and an AI agent service gives the player hints. | Unity, C#, EDA, AI |
 | **[REDD+ Platform](https://github.com/mariannedutra/hackamarh)** | Web platform for managing the REDD+ program (reducing deforestation emissions), from calls for proposals to project accountability. | Next.js, Supabase, Postgres |
 | **[Local RAG](https://github.com/mariannedutra/local-rag)** | A study of Retrieval-Augmented Generation with local LLMs: document retrieval and generation with no cloud involved. | Python, Ollama, ChromaDB, LangChain |
